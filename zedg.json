@@ -1,16 +1,16 @@
 {
-  "version": "1.33.0",
+  "version": "1.33.0.1",
   "description": "Zed Editor (Localized / 汉化版)",
   "homepage": "https://github.com/zhtshan/zed-globalization",
   "license": "GPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/zhtshan/zed-globalization/releases/download/v1.33.0/zedg-zh-cn-windows-x86_64-v1.33.0.zip",
-      "hash": "008278e170c95df9d4efa17be42ba6f558d24c522dbad4c7806ee7dcb04fbd04"
+      "url": "https://github.com/zhtshan/zed-globalization/releases/download/v1.33.0.1/zedg-zh-cn-windows-x86_64-v1.33.0.zip",
+      "hash": "6aec3e9d2652a1979f467d3998c45b5480340793e85d4725684290345c646897"
     },
     "arm64": {
-      "url": "https://github.com/zhtshan/zed-globalization/releases/download/v1.33.0/zedg-zh-cn-windows-aarch64-v1.33.0.zip",
-      "hash": "46c1cebfbc68b873b58e4a0937fa16870d507203de86fb369ed9c406fd874a56"
+      "url": "https://github.com/zhtshan/zed-globalization/releases/download/v1.33.0.1/zedg-zh-cn-windows-aarch64-v1.33.0.zip",
+      "hash": "cd677f66efdbecc5ed4dc4b3e2d3862c9eb7447b61f1818cf2358a62acefec8b"
     }
   },
   "bin": [
